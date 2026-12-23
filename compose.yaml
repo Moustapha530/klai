@@ -1,0 +1,99 @@
+services:
+  web_app:
+    build: .
+    container_name: klai_store_app
+    restart: unless-stopped
+
+    environment:
+      HOME: /tmp
+
+    env_file:
+      - .env
+
+    networks:
+      - frotend
+      - backend
+
+    ports:
+      - '8000:8000'
+
+    volumes:
+      - .:/app
+      - /app/.venv
+      - /app/.vscode
+
+    depends_on:
+      db: 
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+
+
+    ports:
+      - '5432:5432'
+
+    environment:
+      POSTGRES_USER: /run/.secrets/db_user
+      POSTGRES_DB: /run/.secrets/db_name
+      POSTGRES_PASSWORD: /run/.secrets/db_password
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 30s
+      retries: 10
+      start_period: 10s
+
+    secrets:
+      - db_user
+      - db_name
+      - db_password
+
+  redis:
+    image: redis:8.12-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "--appendonly", "yes"]
+
+    ports:
+      - '127.0.0.1:6379:6379'
+
+    volumes:
+      - redis_data:/data
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 30s
+      retries: 10
+      start_period: 10s
+    
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  frotend:
+  backend:
+    internal: true
+
+
+secrets:
+  django_secret_key:
+    file: ./.secrets/django_secret_key
+
+  db_user:
+    file: ./.secrets/db_user
+
+  db_name:
+    file: ./.secrets/db_name
+
+  db_password:
+    file: ./.secrets/db_password
