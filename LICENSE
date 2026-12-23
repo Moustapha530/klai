@@ -1,24 +1,49 @@
-This is free and unencumbered software released into the public domain.
+Klai Non-Commercial License
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright (c) 2026 Moustapha
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+1. Definitions
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+"Software" means the source code and other materials in this repository
+that are made available under this license.
 
-For more information, please refer to <https://unlicense.org>
+"Commercial Use" means using, distributing, or making the Software or a
+derivative work available primarily for commercial advantage or monetary
+compensation. This includes using it in a product or service offered for
+a fee, to generate advertising or subscription revenue, or for a
+business's internal operations.
+
+2. Copyright permission
+
+Permission is granted to any person to use, copy, modify, and distribute
+the Software and derivative works, solely for non-commercial purposes,
+subject to the conditions below:
+
+  - This license and the copyright notice must be included with all copies
+    or substantial portions of the Software.
+  - You may not engage in Commercial Use without prior written permission
+    from the copyright holder.
+  - You may not impose additional restrictions that prevent recipients
+    from exercising the non-commercial permissions granted by this license.
+
+For permission to make Commercial Use, contact the copyright holder.
+Any permission must be granted in writing.
+
+3. Names and branding
+
+This license does not grant permission to use the name "Klai", any
+associated name, logo, slogan, or other brand asset to market, endorse,
+or imply affiliation with a product or service. All rights in those
+names and brand assets are reserved by their respective owners. Any
+permitted use of the Software does not grant rights to these marks or
+assets. Separate written permission is required for uses beyond what
+applicable law permits.
+
+4. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
